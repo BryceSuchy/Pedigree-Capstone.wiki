@@ -1,1 +1,3 @@
-Welcome to the Pedigree-Capstone wiki!
+# Welcome to the Pedigree Technologies Capstone Project wiki!
+Project By: * Bryce Suchy
+            * Adam
