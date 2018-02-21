@@ -1,5 +1,8 @@
 
 ***
 # Welcome to the Pedigree Technologies Capstone Project wiki!
-Project By: *Bryce Suchy
-            * Adam
+Project By: Adam Beyer
+            Bryce Suchy
+Kevin Fagan
+Thomas Kistler
+
